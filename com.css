@@ -1,0 +1,322 @@
+/*폰트연결*/
+@import url('https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css');
+  @import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap");
+
+
+/*변수설정*/
+:root {
+    --point1: #F0F0E4;
+    --point2: #BDBDA2;
+
+    --color-0: #000000;
+    --color-3: #333333;
+    --color-6: #666666;
+    --color-9: #999999;
+    --color-f: #ffffff;
+    --color-d: #dddddd;
+    --line-1: 1px solid var(--color-d);
+    --font-name1: 'SUIT Variable';
+}
+
+/*리셋*/
+* {
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    display: inline-block;
+}
+
+li {
+    list-style: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+/*폰트지정*/
+body {
+    font-family: var(--font-name1);
+}
+
+h1 {
+    font-size: 70px;
+    font-weight: 100;
+     font-family: "Playfair", serif;
+    
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: capitalize;
+    margin-bottom: 30px;
+     font-family: "Playfair", serif;
+     color: #474747;
+    
+}
+
+
+h4 {
+    font-size: 16px;
+    font-weight: 600;
+    opacity: 0.8;
+    text-align: center;
+     font-family: "Playfair", serif;
+}
+h4.a{
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Black.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;}
+
+.price{font-size:16px; color:#333333; 
+    text-align: center;
+  font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Black.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    text-align: center;
+    opacity: 0.6;
+
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Thin.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+
+/*공통스타일*/
+.container {
+    max-width: 1300px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+/*버튼,버튼하버작성*/
+button,
+.btn {
+    border: none;
+    padding: 4px;
+    background-color: transparent;
+    text-transform: uppercase;
+    overflow: hidden;
+    letter-spacing: 1px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+button::before,
+.btn::before,
+button::after,
+.btn::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: var(--color-3);
+    position: absolute;
+    bottom: 0;
+}
+
+button::before,
+.btn::before {
+    left: calc(-100% - 10px);
+}
+
+button::after,
+.btn::after {
+    left: -0%;
+}
+
+button:hover::before,
+.btn:hover::before {
+    left: 0;
+    transition: 1s;
+}
+
+button:hover::after,
+.btn:hover::after {
+    left: calc(100% + 10px);
+    transition: 1s;
+}
+
+
+/*서브3*/
+.page-title {
+    height: 400px;
+    background-color: var(--point1);
+}
+
+.page-title img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: brightness(0.5);
+}
+
+.page-title h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+/*서브3인풋박스*/
+input,
+textarea {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    display: block;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #aaaaaa;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #999999;
+    text-transform: capitalize;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #333333;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+input:focus::placeholder,
+textarea:focus::placeholder {
+    color: transparent;
+}
+
+textarea {
+    height: 200px;
+    resize: none;
+}
+
+/*해더, 푸터, 등등*/
+
+/*푸터*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--point2);
+    color: #333333;
+    text-align: center;
+    padding: 100px 0;
+}
+
+footer .item {
+    width: 33.3%;
+}
+
+footer img {
+    width: auto;
+    margin: 0 auto 20px;
+}
+
+footer a {
+    display: block;
+}
+
+footer .box {
+    max-width: 300px;
+    margin: 0 auto 30px;
+}
+
+footer .fa-paper-plane {
+    position: absolute;
+    right: 0;
+    top: 9px;
+}
+
+footer .item1{line-height: 30px;}
+
+
+/*해더*/
+header {
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color:var(--point1);
+    backdrop-filter: blur(20px);
+    padding: 0 40px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+
+header .left {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+}
+
+header .menu {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+header .right {
+    padding: 10px;
+}
+@media(max-width:800px){
+    header{height: 60px;padding: 0 20px;}
+    header .menu{display: none;}
+    header .left{position: absolute;left: 50%; transform: translate(-50%,0);z-index: 10;}
+    header .right{width: 100%;}
+    header .fa-bars{position: absolute; right: 0;}
+
+}
+
+/*모바일 메뉴*/
+.m-menu{
+    position: fixed; right:0;top: 0;z-index: 999;
+    background-color: #000000; color: rgba(255,255,255,0.7);
+height: 100%; padding: 20px;box-sizing: border-box;
+width: 450px;
+}
+.m-menu .row{}
+.m-menu .row1{display: flex;align-items: center;justify-content: space-between;}
+.m-menu .row2{border-top: 1px solid #999999; border-bottom: 1px solid #999999; line-height: 50px;
+font-size: 30px; padding: 20px 0; text-transform: uppercase;
+margin-bottom: 16px;
+}
+.m-menu .row3{text-transform: capitalize; display: flex;gap: 10px;}
+.m-menu .row4{position: absolute;bottom: 20px; font-size: 13px;font-weight: 200;text-transform: capitalize;}
+.m-menu .row4 a{display: block;}
+@media(max-width:800px){
+    .m-menu{width: 100%;}
+
+}
+
+/*모바일메뉴 초기값*/
+.m-menu{display: none;}

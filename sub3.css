@@ -1,0 +1,96 @@
+.contact1{padding-top: 100px; padding-bottom: 100px;}
+.contact1 .container{
+    text-align: center;
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+}
+.contact1 a{display: block;}
+
+
+/*서브3 컨택트2*/
+.contact2{padding-bottom: 100px;}
+.contact2 .container{
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 800px;
+}
+
+.page-title h1{font-weight: 700; font-size: 80px; letter-spacing: 10px; }
+
+
+.contact2 .item4{grid-column: 2 span;}
+.contact2 .item5{grid-column: 2 span;}
+
+
+@media(max-width:800px){
+    .contact1 .container{grid-template-columns: 1fr; gap: 30px;}
+    .contact2 .container{grid-template-columns: 1fr;}
+    .contact1 .item{grid-column: auto;}
+}
+
+
+/*서브2 샵1작성*/
+
+.shop1 .icon-group{border: 1px solid red; position: absolute; top:10px; left: 250px;}
+.shop1{padding-top: 100px;padding-bottom: 100px;}
+.shop1 .cont1{
+    display: flex; justify-content: space-between;
+    align-items: center; margin-bottom: 30px; padding-top: 100px;
+}
+
+.shop1 select{
+    border: none; border-bottom: 1px solid #666666;
+    width: 150px; outline: none; padding-bottom: 4px;
+}
+.shop1 h2{text-align: center; padding-top: 100px;}
+.shop1-title p{padding-bottom: 50px;}
+
+
+/*서브페이지 베스트셀러부분*/
+.shop1 .cont2{
+    display: grid;grid-template-columns: repeat(4,1fr); gap: 30px;
+}
+.shop1 .cont2 h4{padding-bottom: 20px;}
+.shop1 p{padding-top: 30px;}
+.shop1 .cont2 img{
+  transition: 0.3s;
+}
+.cont2 img:hover {
+  transform: scale(1.1);
+}
+/*위에 슬라이드 이미지*/
+.shop1 .img{width:1300px;height: 500px; display: block; align-items: center; justify-content: center; object-fit: cover; margin: 0 auto;}
+
+
+@media(max-width:800px){
+    .shop .cont2{grid-template-columns: 1fr 1fr;}
+}
+
+
+
+/*어바웃*/
+.about{padding-bottom: 100px; padding-top: 100px; 
+text-align: center;}
+
+.about1 h2{margin-top: 150px;}
+
+
+/*어바웃 상단 구매하기버튼*/
+.about .btn{display:inline-block; padding-top: 30px;}
+
+
+
+/*어바웃2*/
+.about2 .img-box{display: grid; grid-template-columns: 1fr 1fr; gap: 20px;}
+
+
+
+/*어바웃3*/
+.about3 .container{display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px;}
+.about3 .item{border: 1px solid #ddd; padding: 30px 0 100px; } 
+.about3 .img-box{height: 500px;}
+.about3 h4{padding-bottom: 20px;}
+.about3 p{text-align: left; padding: 0 80px;}
+
+
+
+

@@ -1,0 +1,92 @@
+main{
+height: 100vh; width: 100%;
+}
+img{height: 100%; width: 100%; object-fit: cover;
+display: block;}
+
+.swiper{height: 100%; width: 100%;}
+
+.swiper-slide img {
+  filter: brightness(0.5);
+
+}
+main .slide-text{position: absolute;top: 50%;left: 50%;transform: translate(-50%,-50%);
+color: white;}
+h2.main{color: white; font-weight: 400;font-size: 40px;}
+main h1{font-weight: 600;}
+
+/*섹션1 기프트파인더 , 센트파인더*/
+.section1{padding-top: 100px; padding-bottom: 100px;}
+.section1 .container{ text-align: center;
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 30px;
+}
+.section1 p{padding-bottom: 10px;}
+.section1 .text-left{text-align: left;}
+.section1 h4{padding: 20px 0 30px;}
+
+@media(max-width:800px){
+    .section1 .container{grid-template-columns: 1fr;
+}}
+
+/*섹션2 어바웃 비디오,글*/
+.section2{text-align: center;padding-top: 100px;  padding-bottom: 100px;}
+.section2 p{max-width: 700px; margin: 0 auto 30px;
+word-break: keep-all; 
+}
+
+.section2 .banner-video{
+    padding-bottom: 50px; padding-top: 50px;
+height: 350px;
+object-fit: cover;
+margin: 0 auto;
+width: 800px;}
+.section2 .about-text p{line-height: 30px;}
+
+
+
+/*섹션3 베스트셀러*/
+.section3{padding-bottom: 100px;}
+.section3 .container{
+    display: grid;grid-template-columns: 1fr 1fr 1fr; gap: 30px;
+}
+.section3 .img-box{margin-bottom: 20px;}
+
+@media(max-width:800px){
+    .section3 .container{grid-template-columns: 1fr 1fr;}
+}
+.section3 h4{padding: 10px 0 30px;}
+
+/*섹션4 띠배너이미지*/
+.section4{padding-bottom: 100px;}
+.section4 .bg{object-fit: cover;}
+.section4 .play{border: 3px solid red;
+position:absolute;top: 50%;left: 50%;
+transform: translate(-50%,-50%);
+}
+
+
+@media(max-width:800px){
+    .section4 .bg{min-height: 300px;}
+}
+/*섹션5 이미지3개*/
+.section5{padding-top: 100px; padding-bottom: 100px;}
+.section5 .container{display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 30px;}
+.section5 h4{padding: 10px 0 30px;}
+.section5 img{margin-bottom: 20px;}
+
+@media(max-width:800px){
+    .section5 .container{grid-template-columns: 1fr 1fr;}
+}
+
+/*섹션6*/
+
+.section6{ text-align: center;padding-top: 100px; padding-bottom: 100px;}
+.section6 .container{display: flex; align-items: center; justify-content: center; gap: 20px;}
+.section6 img{width: auto; margin: 0 auto 30px;}
+.section6 p{max-width: 700px;margin: 0 auto 30px;}
+.section6 span{color: black ;opacity: 1;  font-size: 16px;font-weight: 600;}
+.section6 .text-box.highlight p{color: #333;}
+.text-box.highlight { padding: 50px;
+}
